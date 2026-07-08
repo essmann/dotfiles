@@ -12,6 +12,7 @@ set -x waybardir $HOME/.config/waybar
 
 set -x SSH_AUTH_SOCK $XDG_RUNTIME_DIR/ssh-agent.socket
 
+fish_add_path /home/essmann/.dotnet/tools
 
 echo "[ENV VARIABLES]"
 echo "coding  ->  $coding "
