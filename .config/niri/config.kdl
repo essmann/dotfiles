@@ -55,7 +55,7 @@ window-rule {
 
 
 spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
-spawn-at-startup "swaybg -i /home/essmann/Pictures/wallpapers/davinci.jpg  -m fill"
+spawn-at-startup "swaybg" "-i" "/home/essmann/Pictures/wallpapers/davinci2.jpg" "-m" "fill"
 
 input {
 
